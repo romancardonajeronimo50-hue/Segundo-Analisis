@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lúmina Rooftop Bar: experiencia de coctelería artesanal, música selecta y terraza urbana con vista a la ciudad de Medellín.">
+  <meta name="theme-color" content="#151320">
+  <title>Lúmina Rooftop Bar - Cocteles Artesanales en Medellín</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <script>
+    document.documentElement.classList.remove('no-js');
+    document.documentElement.classList.add('js-enabled');
+  </script>
+  <link rel="preload" href="css/styles.css" as="style">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <img src="assets/logo-lumina.svg" alt="Logo Lúmina Rooftop Bar">
+      <span>Lúmina <strong>Rooftop Bar</strong></span>
+    </a>
+
+    <button type="button" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav">☰</button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#menu">Carta</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#reservas">Reservas</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero__content">
+        <p class="eyebrow">Coctelería de autor · Medellín</p>
+        <h1>Un bar de altura para noches memorables.</h1>
+        <p>Lúmina combina cocteles artesanales, música selecta y una terraza urbana con vista a la ciudad.</p>
+        <div class="hero__actions">
+          <a class="btn btn-primary" href="#reservas">Reservar mesa</a>
+          <a class="btn btn-secondary" href="#menu">Ver carta</a>
+        </div>
+      </div>
+      <div class="hero__media">
+        <picture>
+          <source srcset="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=1200&q=80" type="image/jpeg">
+          <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=1200&q=80" alt="Terraza del bar con coctel principal" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='assets/hero-bar.svg'">
+        </picture>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Datos destacados del bar">
+      <article><strong>24</strong><span>cocteles de autor</span></article>
+      <article><strong>4.8</strong><span>calificación promedio</span></article>
+      <article><strong>360°</strong><span>vista urbana</span></article>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">Carta recomendada</p>
+        <h2>Sabores diseñados para sorprender</h2>
+        <p>Filtra la carta por categoría y revisa las recomendaciones del bartender.</p>
+      </div>
+
+      <div class="filters" aria-label="Filtros de carta">
+        <button class="filtro-chip is-active" data-filter="todos" aria-pressed="true">Todos</button>
+        <button class="filtro-chip" data-filter="cocteles" aria-pressed="false">Cocteles</button>
+        <button class="filtro-chip" data-filter="sin-alcohol" aria-pressed="false">Sin alcohol</button>
+        <button class="filtro-chip" data-filter="tapas" aria-pressed="false">Tapas</button>
+      </div>
+
+      <div class="menu-grid">
+        <article class="drink-card" data-category="cocteles">
+          <img src="https://images.unsplash.com/photo-1510627498534-cf7e9002facc?auto=format&fit=crop&w=800&q=80" alt="Coctel Cítrico Dorado" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='assets/cocktail-citrico.svg'">
+          <div>
+            <h3>Cítrico Dorado</h3>
+            <p>Ron especiado, maracuyá, miel de panela y perfume de naranja.</p>
+            <strong>$32.000</strong>
+          </div>
+        </article>
+        <article class="drink-card" data-category="cocteles">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=80" alt="Coctel Bruma Roja" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='assets/cocktail-rojo.svg'">
+          <div>
+            <h3>Bruma Roja</h3>
+            <p>Ginebra, frutos rojos, soda artesanal y humo frío de romero.</p>
+            <strong>$35.000</strong>
+          </div>
+        </article>
+        <article class="drink-card" data-category="sin-alcohol">
+          <img src="https://images.unsplash.com/photo-1523906630133-f6934a1abf2a?auto=format&fit=crop&w=800&q=80" alt="Bebida Jardín Ahumado" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='assets/cocktail-verde.svg'">
+          <div>
+            <h3>Jardín Ahumado</h3>
+            <p>Pepino, albahaca, limón mandarino, soda y toque ahumado.</p>
+            <strong>$24.000</strong>
+          </div>
+        </article>
+        <article class="drink-card" data-category="cocteles">
+          <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=800&q=80" alt="Coctel Expresión Nocturna" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='assets/cocktail-citrico.svg'">
+          <div>
+            <h3>Expresión Nocturna</h3>
+            <p>Vodka premium, black currant, cardamomo y tónica artesanal.</p>
+            <strong>$38.000</strong>
+          </div>
+        </article>
+        <article class="drink-card" data-category="sin-alcohol">
+          <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=800&q=80" alt="Bebida Refrescante Verano" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='assets/cocktail-rojo.svg'">
+          <div>
+            <h3>Verano Refrescante</h3>
+            <p>Sandía fresca, hierbabuena, cítricos y espuma de ginger.</p>
+            <strong>$20.000</strong>
+          </div>
+        </article>
+        <article class="drink-card" data-category="tapas">
+          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=800&q=80" alt="Tabla Gourmet" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='assets/gallery-rooftop.svg'">
+          <div>
+            <h3>Tabla Gourmet</h3>
+            <p>Selección de quesos artesanales, jamón serrano y aceitunas premium.</p>
+            <strong>$42.000</strong>
+          </div>
+        </article>
+        <article class="drink-card" data-category="tapas">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Croquetas de la Casa" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='assets/cocktail-verde.svg'">
+          <div>
+            <h3>Croquetas de la Casa</h3>
+            <p>Croquetas crujientes de jamón y queso, acompañadas de mayonesa de ajo.</p>
+            <strong>$18.000</strong>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience" id="experiencia">
+      <picture>
+        <source srcset="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80" type="image/jpeg">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80" alt="Vista de la terraza nocturna de Lúmina" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='assets/gallery-rooftop.svg'">
+      </picture>
+      <div>
+        <p class="eyebrow">La experiencia</p>
+        <h2>Lujo, música y conexión.</h2>
+        <p>Lúmina no es solo un bar. Es un destino para momentos inolvidables: desde atardeceres tranquilos hasta noches de celebración con música en vivo.</p>
+        <ul class="feature-list">
+          <li><strong>Viernes DJ Set:</strong> Música electrónica y lounge hasta la medianoche</li>
+          <li><strong>Sábados Degustación:</strong> Cocteles especiales y maridaje premium</li>
+          <li><strong>Domingos Atardecer:</strong> Mocktails, ambiente relajado y vista 360°</li>
+          <li>Terraza semiprivada para grupos hasta 20 personas</li>
+          <li>Wi-Fi de alta velocidad y enchufes disponibles</li>
+          <li>Parking validado en centro comercial adyacente</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section booking" id="reservas">
+      <div class="section-heading">
+        <p class="eyebrow">Reservas</p>
+        <h2>Agenda tu mesa</h2>
+        <p>Completa el formulario. El sistema debe validar los datos y mostrar una confirmación.</p>
+      </div>
+
+      <form class="booking-form" id="reserva-form" aria-label="Formulario de reservas">
+        <label>Nombre completo
+          <input type="text" id="nombre" placeholder="Ej. Ana Pérez" required>
+        </label>
+        <label>Correo electrónico
+          <input type="email" id="correo" placeholder="ana@email.com" required>
+        </label>
+        <label>Teléfono (celular)
+          <input type="tel" id="telefono" placeholder="+57 300 123 4567" required>
+        </label>
+        <label>Número de personas
+          <input type="number" id="personas" min="1" max="10" placeholder="2" required>
+        </label>
+        <label>Fecha de reserva
+          <input type="date" id="fecha" required>
+        </label>
+        <label>Hora preferida
+          <input type="time" id="hora" required>
+        </label>
+        <button class="btn btn-primary" type="submit">Confirmar reserva</button>
+        <p class="form-message" id="mensaje-formulario" aria-live="polite" aria-atomic="true"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Lúmina Rooftop Bar · Proyecto académico con errores intencionales.</p>
+    <p>Cra. 45 #10-80, Medellín · contacto@luminarooftop.test</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
